@@ -1,0 +1,709 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yash Jha | IT Portfolio</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <style>
+        :root {
+            --primary: #635bff;
+            --secondary: #00b8d9;
+            --dark: #172033;
+            --light: #f5f7ff;
+            --text: #536078;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: var(--light);
+            color: var(--dark);
+        }
+
+        a {
+            text-decoration: none;
+        }
+
+        header {
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            background: rgba(255, 255, 255, .95);
+            backdrop-filter: blur(12px);
+            box-shadow: 0 3px 20px rgba(0, 0, 0, .06);
+        }
+
+        nav {
+            max-width: 1150px;
+            margin: auto;
+            padding: 17px 22px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 25px;
+            font-weight: 800;
+            background: linear-gradient(90deg, #999899, #00b8d9);
+            background-clip: text;
+            color: transparent;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 24px;
+            list-style: none;
+        }
+
+        .nav-links a {
+            color: var(--dark);
+            font-size: 14px;
+            font-weight: 500;
+        }
+
+        .nav-links a:hover {
+            color: var(--primary);
+        }
+
+        .menu-btn {
+            display: none;
+            font-size: 24px;
+            cursor: pointer;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: auto;
+            padding: 75px 22px;
+        }
+
+        .hero {
+            min-height: 570px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 40px;
+        }
+
+        .hero-content {
+            max-width: 650px;
+        }
+
+        .hello {
+            color: var(--primary);
+            font-weight: 700;
+            letter-spacing: 2px;
+        }
+
+        .hero h1 {
+            font-size: clamp(38px, 6vw, 65px);
+            line-height: 1.2;
+            margin: 15px 0;
+        }
+
+        .gradient-text {
+            background: linear-gradient(90deg, #635bff, #00b8d9);
+            background-clip: text;
+            color: transparent;
+        }
+
+        .hero p {
+            color: var(--text);
+            line-height: 1.9;
+            margin-bottom: 25px;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 12px 24px;
+            margin: 5px;
+            border-radius: 9px;
+            color: white;
+            background: linear-gradient(90deg, #635bff, #00b8d9);
+            font-weight: 600;
+            border: none;
+            cursor: pointer;
+            font-family: inherit;
+        }
+
+        .btn-outline {
+            background: white;
+            color: var(--primary);
+            border: 2px solid var(--primary);
+        }
+
+        .profile-box {
+            width: 280px;
+            height: 280px;
+            min-width: 280px;
+            border-radius: 50%;
+            padding: 9px;
+            background: linear-gradient(135deg, #635bff, #00b8d9, #ff65a3);
+            box-shadow: 0 15px 45px rgba(99, 91, 255, .25);
+        }
+
+        .profile-box img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            border-radius: 50%;
+            background: white;
+        }
+
+        section {
+            scroll-margin-top: 75px;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 42px;
+        }
+
+        .section-title h2 {
+            font-size: 34px;
+            font-weight: 800;
+        }
+
+        .section-title span {
+            color: var(--primary);
+        }
+
+        .section-title p {
+            color: var(--text);
+            margin-top: 8px;
+        }
+
+        .about-card,
+        .info-card,
+        .project-card,
+        .certificate-card {
+            background: white;
+            padding: 28px;
+            border-radius: 17px;
+            box-shadow: 0 8px 30px rgba(25, 35, 70, .06);
+        }
+
+        .about-card p {
+            color: var(--text);
+            line-height: 2;
+        }
+
+        .info-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 18px;
+            margin-top: 22px;
+        }
+
+        .info-card h3 {
+            color: var(--primary);
+            margin-bottom: 10px;
+        }
+
+        .info-card p {
+            color: var(--text);
+            line-height: 1.8;
+        }
+
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(145px, 1fr));
+            gap: 20px;
+        }
+
+        .skill-card {
+            background: white;
+            padding: 24px 12px;
+            border-radius: 16px;
+            text-align: center;
+            box-shadow: 0 7px 25px rgba(25, 35, 70, .06);
+            transition: .3s;
+        }
+
+        .skill-card:hover {
+            transform: translateY(-7px);
+            box-shadow: 0 12px 28px rgba(99, 91, 255, .13);
+        }
+
+        .tech-logo {
+            width: 65px;
+            height: 65px;
+            object-fit: contain;
+            display: block;
+            margin: 0 auto 15px;
+        }
+
+        .skill-card h3 {
+            font-size: 14px;
+            font-weight: 600;
+        }
+
+        .projects-grid,
+        .cert-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 22px;
+        }
+
+        .project-card h3,
+        .certificate-card h3 {
+            color: var(--primary);
+            margin-bottom: 12px;
+        }
+
+        .project-card p,
+        .certificate-card p {
+            color: var(--text);
+            line-height: 1.8;
+        }
+
+        .project-icon {
+            font-size: 35px;
+            color: var(--primary);
+            margin-bottom: 15px;
+        }
+
+        .contact-card {
+            background: white;
+            padding: 30px;
+            border-radius: 18px;
+            box-shadow: 0 8px 30px rgba(25, 35, 70, .06);
+        }
+
+        .contact-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 18px;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            padding: 15px;
+            border: 1px solid #edf0f8;
+            border-radius: 12px;
+            color: var(--dark);
+            transition: .3s;
+            min-width: 0;
+        }
+
+        .contact-item:hover {
+            border-color: var(--primary);
+            transform: translateY(-3px);
+        }
+
+        .brand-logo {
+            width: 42px;
+            height: 42px;
+            object-fit: contain;
+            flex-shrink: 0;
+        }
+
+        .contact-item span {
+            font-size: 14px;
+            font-weight: 600;
+            overflow-wrap: anywhere;
+        }
+
+        footer {
+            text-align: center;
+            padding: 25px;
+            background: #172033;
+            color: white;
+        }
+
+        #topBtn {
+            position: fixed;
+            bottom: 22px;
+            right: 22px;
+            width: 45px;
+            height: 45px;
+            border: none;
+            border-radius: 50%;
+            background: var(--primary);
+            color: white;
+            font-size: 19px;
+            cursor: pointer;
+            display: none;
+        }
+
+        @media(max-width:768px) {
+            .menu-btn {
+                display: block;
+            }
+
+            .nav-links {
+                display: none;
+                position: absolute;
+                top: 65px;
+                left: 0;
+                width: 100%;
+                padding: 22px;
+                background: white;
+                flex-direction: column;
+                gap: 18px;
+            }
+
+            .nav-links.show {
+                display: flex;
+            }
+
+            .hero {
+                flex-direction: column-reverse;
+                text-align: center;
+                padding-top: 55px;
+            }
+
+            .profile-box {
+                width: 210px;
+                height: 210px;
+                min-width: 210px;
+            }
+
+            .info-grid,
+            .contact-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .section-title h2 {
+                font-size: 28px;
+            }
+        }
+
+        @media print {
+
+            header,
+            .btn,
+            #topBtn,
+            footer {
+                display: none !important;
+            }
+
+            body {
+                background: white;
+            }
+
+            .container {
+                padding: 25px 10px;
+            }
+
+            .skill-card,
+            .project-card,
+            .about-card,
+            .info-card {
+                box-shadow: none;
+                border: 1px solid #ddd;
+                break-inside: avoid;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <nav>
+            <div class="logo">YASH.</div>
+            <div class="menu-btn" id="menuBtn"><i class="fas fa-bars"></i></div>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#certificates">Certificates</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- HOME -->
+    <section class="container hero" id="home">
+        <div class="hero-content">
+            <div class="hello">HELLO, I'M</div>
+            <h1>Yash <span class="gradient-text">Jha</span></h1>
+            <h2 class="gradient-text">IT Student</h2>
+            <p>
+                I am a passionate IT student pursuing BCA and a Diploma
+                holder in Information Technology. I enjoy learning new
+                technologies and building practical digital solutions.
+            </p>
+            <a href="#contact" class="btn">Let's Connect</a>
+            <button class="btn btn-outline" onclick="window.print()">
+                <i class="fas fa-download"></i> Download Resume
+            </button>
+        </div>
+
+        <div class="profile-box">
+            <img src="C:\Users\Administrator\Desktop\images\my photo.jpg.jpg" onerror="this.style.display='none';this.parentElement.innerHTML='
+        <div style=" display: flex;align-items: center;justify-content: center;height: 20%;">
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="container" id="about">
+        <div class="section-title">
+            <h2>About <span>Me</span></h2>
+            <p>Know more about me</p>
+        </div>
+
+        <div class="about-card">
+            <p>
+                I am an enthusiastic IT student with a completed Diploma
+                in Information Technology and currently pursuing BCA.
+                I have knowledge of Advanced Excel, Web Development,
+                MySQL, Programming and Computer Operations. I am a fresher
+                looking for opportunities to learn, improve and contribute
+                my technical skills.
+            </p>
+        </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section class="container" id="education">
+        <div class="section-title">
+            <h2>My <span>Education</span></h2>
+            <p>Academic background</p>
+        </div>
+
+        <div class="info-grid">
+            <div class="info-card">
+                <h3><i class="fas fa-graduation-cap"></i> BCA</h3>
+                <p>Bachelor of Computer Applications</p>
+                <p>Currently Pursuing – 2nd Year</p>
+            </div>
+
+            <div class="info-card">
+                <h3><i class="fas fa-laptop-code"></i> Diploma in IT</h3>
+                <p>Diploma in Information Technology</p>
+                <p>Completed</p>
+            </div>
+
+            <div class="info-card">
+                <h3><i class="fas fa-school"></i> 12th</h3>
+                <p>Rajasthan State Open School</p>
+            </div>
+
+            <div class="info-card">
+                <h3><i class="fas fa-book"></i> 10th</h3>
+                <p>Rajasthan State Board</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="container" id="skills">
+        <div class="section-title">
+            <h2>My <span>Technical Skills</span></h2>
+            <p>Technologies and tools I work with</p>
+        </div>
+    </section>
+    <div class="skills-grid">
+
+        <div class="skill-card">
+            <img class="tech-logo" src=" C:\Users\Administrator\Desktop\images\excel.jpg.png" alt="Microsoft Excel">
+            <h3>Advanced Excel</h3>
+        </div>
+
+        <div class="skill-card">
+            <img class="tech-logo" src="C:\Users\Administrator\Desktop\images\power bi.jpg.jpg" alt="Power BI">
+            <h3>Power BI</h3>
+        </div>
+
+        <div class="skill-card">
+            <img class="tech-logo" src="C:\Users\Administrator\Desktop\images\html5 logo.jpg.webp"
+                alt="HTML">
+            <h3>HTML</h3>
+        </div>
+
+        <div class="skill-card">
+            <img class="tech-logo" src="C:\Users\Administrator\Desktop\images\CSS3_logo.jpg.webp"
+                alt="CSS">
+            <h3>CSS</h3>
+        </div>
+
+        <div class="skill-card">
+            <img class="tech-logo"
+                src="C:\Users\Administrator\Desktop\images\JAVASCRIPT LOGO.JPG.png"
+                alt="JavaScript">
+            <h3>JavaScript</h3>
+        </div>
+
+        <div class="skill-card">
+            <img class="tech-logo" src="C:\Users\Administrator\Desktop\images\SQL LOGO.JPG.png"
+                alt="MySQL">
+            <h3>MySQL</h3>
+        </div>
+
+        <div class="skill-card">
+            <img class="tech-logo"
+                src="C:\Users\Administrator\Desktop\images\C++ LOGO.JPG.png" alt="C++">
+            <h3>C / C++</h3>
+        </div>
+
+        <div class="skill-card">
+            <img class="tech-logo" src="C:\Users\Administrator\Desktop\images\LINUX LOGO.JPG.png"
+                alt="Linux">
+            <h3>Linux</h3>
+        </div>
+
+        <div class="skill-card">
+            <img class="tech-logo"
+                src="C:\Users\Administrator\Desktop\images\WINDOWS LOGO.JPG.png" alt="Windows">
+            <h3>Windows OS</h3>
+        </div>
+
+        <div class="skill-card">
+            <img class="tech-logo" src= "C:\Users\Administrator\Desktop\images\IT SUPPORT LOGO.JPG.png" alt="IT SUPPORT">
+            <h3>IT Support</h3>
+        </div>
+
+    </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="container" id="projects">
+        <div class="section-title">
+            <h2>My <span>Projects</span></h2>
+            <p>Some of my practical work</p>
+        </div>
+
+        <div class="projects-grid">
+            <div class="project-card">
+                <div class="project-icon"><i class="fas fa-globe"></i></div>
+                <h3>Personal Portfolio Website</h3>
+                <p>
+                    A responsive personal portfolio website developed
+                    using HTML, CSS and JavaScript to showcase my
+                    skills, education and projects.
+                </p>
+            </div>
+
+            <div class="project-card">
+                <div class="project-icon"><i class="fas fa-chart-column"></i></div>
+                <h3>Excel Dashboard</h3>
+                <p>
+                    A practical Excel dashboard project using data
+                    cleaning, Pivot Tables, charts and reporting
+                    techniques.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- CERTIFICATES -->
+    <section class="container" id="certificates">
+        <div class="section-title">
+            <h2>Certificates & <span>Learning</span></h2>
+            <p>My certifications and self-learning journey</p>
+        </div>
+
+        <div class="cert-grid">
+            <div class="certificate-card">
+                <img class="tech-logo" src="C:\Users\Administrator\Desktop\images\excel.jpg.png" alt="Excel Logo">
+                <h3>Advanced Excel</h3>
+                <p>Completed Advanced Excel training from AIT Computer Institute.</p>
+            </div>
+
+            <div class="certificate-card">
+                <img class="tech-logo" src="C:\Users\Administrator\Desktop\images\power bi.jpg.jpg"
+                    alt="Power BI Logo">
+                <h3>Power BI – Self Learning</h3>
+                <p>
+                    Learning Power BI through Satish Dhawale's YouTube
+                    tutorials and practical exercises. Self-learning,
+                    not a formal certification.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="container" id="contact">
+        <div class="section-title">
+            <h2>Let's <span>Connect</span></h2>
+            <p>Feel free to contact me</p>
+        </div>
+
+        <div class="contact-card">
+            <div class="contact-grid">
+
+                <a class="contact-item" href="mailto:YOUR_EMAIL@gmail.com">
+                    <img class="brand-logo" src="C:\Users\Administrator\Desktop\images\gmail.jpg.png" alt="Gmail Logo">
+                    <span>Email Me</span>
+                </a>
+
+                <a class="contact-item" href="https://wa.me/YOUR_NUMBER" target="_blank">
+                    <img class="brand-logo" src="C:\Users\Administrator\Desktop\images\whatsapp.jpg.jpg"
+                        alt="WhatsApp Logo">
+                    <span>WhatsApp</span>
+                </a>
+
+                <a class="contact-item" href="https://www.linkedin.com/in/yash-jha-a23ba3389/" target="_blank">
+                    <img class="brand-logo" src="C:\Users\Administrator\Desktop\images\linkedin.jpg.png"
+                        alt="LinkedIn Logo">
+                    <span>LinkedIn Profile</span>
+                </a>
+
+                <a class="contact-item" href="https://github.com/" target="_blank">
+                    <img class="brand-logo" src="C:\Users\Administrator\Desktop\images\github.jpg.png"
+                        alt="GitHub Logo">
+                    <span>GitHub Profile</span>
+                </a>
+
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2026 Yash Jha | Personal Portfolio Website</p>
+        <p>Designed with <i class="fas fa-heart" style="color:#ff5c83;"></i> and Passion</p>
+    </footer>
+
+    <button id="topBtn" title="Back to top">
+      ↑
+    </button>
+
+    <script>
+        const menuBtn = document.getElementById("menuBtn");
+        const navLinks = document.getElementById("navLinks");
+
+        menuBtn.addEventListener("click", () => {
+            navLinks.classList.toggle("show");
+        });
+
+        document.querySelectorAll(".nav-links a").forEach(link => {
+            link.addEventListener("click", () => {
+                navLinks.classList.remove("show");
+            });
+        });
+
+        const topBtn = document.getElementById("topBtn");
+
+        window.addEventListener("scroll", () => {
+            topBtn.style.display = window.scrollY > 300 ? "block" : "none";
+        });
+
+        topBtn.addEventListener("click", () => {
+            window.scrollTo({ top: 0, behavior: "smooth" });
+        });
+    </script>
+
+</body>
+
+</html>
