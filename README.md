@@ -1,6 +1,6 @@
 # My-Resume-Portfolio.io
 # Yash Jha
-<img width="200" height="200" alt="my-photo jpg" src="https://github.com/user-attachments/assets/089572eb-6794-4d14-aa5f-48203c88bbb9" />
+<img width="200" height="200" alt="my-photo.jpg.jpg" src="https://github.com/user-attachments/assets/089572eb-6794-4d14-aa5f-48203c88bbb9" />
 <img width="55" height="55" alt="C++ LOGO JPG" src="https://github.com/user-attachments/assets/dae1b35c-13ce-4495-aa64-3a74bd8abb89" />
 <img width="55" height="200" alt="CSS3_logo jpg" src="https://github.com/user-attachments/assets/55d63d21-c1ab-4272-b40e-fa7bc4cfeca8" />
 <img width="55" height="200" alt="IT SUPPORT LOGO JPG" src="https://github.com/user-attachments/assets/2939d421-99fb-4fc2-bc99-335c33f492e2" />
