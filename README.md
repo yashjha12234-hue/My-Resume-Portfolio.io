@@ -8,10 +8,10 @@
 <img width="200" height="200" alt="gmail jpg" src="https://github.com/user-attachments/assets/5aa1aa89-48ac-402a-a447-938144de1e2d" />
 <img width="200" height="200" alt="github jpg" src="https://github.com/user-attachments/assets/81dbe204-b04f-4754-925a-ec60224bb4e7" />
 <img width="200" height="200" alt="excel jpg" src="https://github.com/user-attachments/assets/169cbace-3519-4c36-9275-b51e50ff341b" />
-<img width="68" height="70" alt="WINDOWS LOGO JPG" src="https://github.com/user-attachments/assets/2d70c771-1d8c-4af3-b41a-561fcd2ab707" />
-<img width="554" height="554" alt="whatsapp jpg" src="https://github.com/user-attachments/assets/c0cf44e1-68a4-4f32-bba3-0aa4d8495882" />
-<img width="172" height="148" alt="SQL LOGO JPG" src="https://github.com/user-attachments/assets/447ca827-9d51-46e2-9803-370a432fb38d" />
-<img width="219" height="213" alt="power bi jpg" src="https://github.com/user-attachments/assets/b8b884d4-fa38-4ede-8d4e-e61a76a131ce" />
-<img width="148" height="148" alt="LINUX LOGO JPG" src="https://github.com/user-attachments/assets/e91948fd-ecdb-4769-a032-80fb58a251ec" />
-<img width="256" height="256" alt="linkedin jpg" src="https://github.com/user-attachments/assets/6cc56bc3-c978-4548-87a4-90b37bc32ade" />
-<img width="167" height="148" alt="JAVASCRIPT LOGO JPG" src="https://github.com/user-attachments/assets/fb862519-9c11-47af-9709-42669dce5b13" />
+<img width="200" height="200" alt="WINDOWS LOGO JPG" src="https://github.com/user-attachments/assets/2d70c771-1d8c-4af3-b41a-561fcd2ab707" />
+<img width="200" height="200" alt="whatsapp jpg" src="https://github.com/user-attachments/assets/c0cf44e1-68a4-4f32-bba3-0aa4d8495882" />
+<img width="200" height="200" alt="SQL LOGO JPG" src="https://github.com/user-attachments/assets/447ca827-9d51-46e2-9803-370a432fb38d" />
+<img width="200" height="200" alt="power bi jpg" src="https://github.com/user-attachments/assets/b8b884d4-fa38-4ede-8d4e-e61a76a131ce" />
+<img width="200" height="200" alt="LINUX LOGO JPG" src="https://github.com/user-attachments/assets/e91948fd-ecdb-4769-a032-80fb58a251ec" />
+<img width="200" height="200" alt="linkedin jpg" src="https://github.com/user-attachments/assets/6cc56bc3-c978-4548-87a4-90b37bc32ade" />
+<img width="200" height="200" alt="JAVASCRIPT LOGO JPG" src="https://github.com/user-attachments/assets/fb862519-9c11-47af-9709-42669dce5b13" />
